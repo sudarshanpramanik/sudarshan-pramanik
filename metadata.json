@@ -1,0 +1,13 @@
+{
+  "name": "VidGram",
+  "description": "A YouTube and Instagram inspired video sharing platform with personal messaging, reels, and vertical scrolling feeds, powered entirely by local browser storage.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "video_upload",
+    "realtime_chat_simulation",
+    "social_features"
+  ]
+}
